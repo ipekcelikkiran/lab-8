@@ -1,0 +1,9 @@
+QUESTIONS:
+
+Operation Time Complexity Merge Sort ? Examining consecutive groups ?
+
+Why is Merge Sort O(n log n)?
+Merge Sort divides the array into two halves recursively until each subarray contains one element. This creates log n levels of division. At each level, merging requires O(n) time. Therefore, the total time complexity is O(n log n).
+
+Why is examining the groups O(n)?
+The algorithm examines every consecutive group of m packets using a single for loop. There are n - m + 1 groups, and calculating the difference for each group takes O(1) time. Therefore, the total time complexity is O(n).
